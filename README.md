@@ -50,7 +50,7 @@ You will need an Azure subscription, permission to manage Entra app registration
         Id,FirstName,LastName,TutorGroup,Relationship,ParentTitle,ParentFirstName,ParentLastName,ParentEmailAddress,ParentPhoneNumber
         ```
 
-    - Upload a file `staff.csv` with the following headers and populate it with all staff who should have access, including administrators. Each `Email` must be unique and match the staff member's Entra user principal name (UPN), which may differ from their email address.
+    - Upload a file `staff.csv` with the following headers and populate it with all staff who should have access, including administrators. Each `Email` must be unique and match the staff member's Entra user principal name (UPN), which may differ from their email address. When supplied, `Id` identifies the staff member across email changes. Keep it unique and never reassign it to another person.
     
         ```csv
         Id,Email,Title,FirstName,LastName

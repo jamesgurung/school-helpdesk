@@ -1,0 +1,39 @@
+{
+  "version": "3.0",
+  "defaultProvider": "jsdelivr",
+  "libraries": [
+    {
+      "library": "chart.js@4.6.3",
+      "destination": "wwwroot/lib/chart.js/",
+      "files": [
+        "dist/chart.umd.min.js",
+        "LICENSE.md"
+      ]
+    },
+    // License files for client assets supplied outside LibMan.
+    {
+      "provider": "filesystem",
+      "library": "https://raw.githubusercontent.com/google/material-design-icons/68e015dbbb6b730b5fe4934e8507cd5a465c8a3d/LICENSE",
+      "destination": "wwwroot/lib/material-symbols/notices/google/",
+      "files": [
+        "LICENSE"
+      ]
+    },
+    // License files for bundled dependencies.
+    {
+      "provider": "filesystem",
+      "library": "https://raw.githubusercontent.com/spdx/license-list-data/v3.27.0/text/CC-BY-SA-3.0.txt",
+      "destination": "wwwroot/lib/chart.js/notices/cc-by-sa/",
+      "files": [
+        "CC-BY-SA-3.0.txt"
+      ]
+    },
+    {
+      "library": "@kurkle/color@0.6.6",
+      "destination": "wwwroot/lib/chart.js/notices/kurkle-color/",
+      "files": [
+        "LICENSE"
+      ]
+    }
+  ]
+}

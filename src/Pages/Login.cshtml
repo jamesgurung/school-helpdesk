@@ -1,0 +1,21 @@
+﻿@page "/login"
+@using Microsoft.AspNetCore.WebUtilities
+@{
+  var returnUrl = Request.Query["path"].FirstOrDefault();
+  var signInUrl = Url.Content("~/login/challenge");
+  if (Url.IsLocalUrl(returnUrl))
+    signInUrl = QueryHelpers.AddQueryString(signInUrl, "path", returnUrl);
+}
+<div class="landing">
+  <img src="/img/logo.png" class="logo" alt="Parent Helpdesk Logo" />
+  <h1>Parent Helpdesk</h1>
+  <p>Strengthening our partnership with parents and carers</p>
+  <a href="@signInUrl" class="login-btn">
+    <span class="material-symbols-rounded">login</span>
+    Sign in with Microsoft
+  </a>
+</div>
+
+<script nonce="@HttpContext.Items["csp-nonce"]">
+  indexedDB.deleteDatabase('helpdesk');
+</script>
